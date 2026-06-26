@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Extrator de Filas JSON",
+  "version": "1.0.0",
+  "description": "Extraia campos de \"fila\" de arquivos JSON e crie filas/regras automaticamente na API Blip.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Extrator de Filas",
+    "default_icon": {
+      "16": "icons/icon-light-32x32.png",
+      "32": "icons/icon-light-32x32.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-light-32x32.png",
+    "32": "icons/icon-light-32x32.png",
+    "48": "icons/apple-icon.png",
+    "128": "icons/apple-icon.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.msging.net/*"]
+}
